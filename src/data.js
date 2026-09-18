@@ -484,6 +484,7 @@ export const PORT = {
             en: "Before writing a single line of code, I spent time understanding the real flow. I watched how the administrator opened Excel, how they searched for information, what questions drivers asked via WhatsApp, what reports were needed at the end of the day.\n\nI realized something important: these people spend 6-8 hours a day in front of the system. If the experience is bad, their entire day is bad.\n\nI designed thinking about two very different types of users:\n\n• The administrator — In the office, with a large computer, needs to see a lot of information at once, generate reports, make quick decisions.\n\n• The delivery driver — On the street, phone in one hand, under the sun, in a hurry. Needs to tap a big button that says \"Delivered\" and continue with their route.\n\nI chose vivid colors (purple and orange instead of corporate grays), rounded corners, subtle animations that make the interface feel alive. When a driver marks a successful delivery, there's a small celebration animation. It seems like a minor detail, but after 50 deliveries a day, those small positive moments matter.",
           },
           images: ["mendiola-platform/dashboard.png", "mendiola-platform/mobile-app.png"],
+          videos: ["mendiola-platform/VIDEO-2026-08-29-16-19-00.mp4", "mendiola-platform/VIDEO-2026-08-29-16-19-48.mp4"],
         },
         {
           title: { es: "Arquitectura técnica", en: "Technical architecture" },
