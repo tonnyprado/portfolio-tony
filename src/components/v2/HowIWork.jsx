@@ -60,10 +60,22 @@ function HowIWork({ lang }) {
 
         <div className="how-i-work-stages">
           {STAGES.map((stage, index) => (
+            // `reveal` lives on a wrapper whose className never changes: the scroll
+            // observer adds `in` to it via classList, and a React re-render of a
+            // changing className (active toggle) would wipe that class and hide the stage.
+            <div key={stage.id} className="reveal">
             <div
-              key={stage.id}
-              className={`how-i-work-stage reveal ${activeStage === stage.id ? 'active' : ''}`}
+              className={`how-i-work-stage ${activeStage === stage.id ? 'active' : ''}`}
               onClick={() => handleStageClick(stage.id)}
+              onKeyDown={(e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                  e.preventDefault();
+                  handleStageClick(stage.id);
+                }
+              }}
+              role="button"
+              tabIndex={0}
+              aria-expanded={activeStage === stage.id}
             >
               <div className="how-i-work-stage-header">
                 <span className="how-i-work-stage-number">
@@ -79,9 +91,12 @@ function HowIWork({ lang }) {
                 </div>
               </div>
               <div className="how-i-work-stage-content">
-                <p>{t(stage.description)}</p>
+                <div className="how-i-work-stage-content-inner">
+                  <p>{t(stage.description)}</p>
+                </div>
               </div>
               <div className="how-i-work-stage-line"></div>
+            </div>
             </div>
           ))}
         </div>
