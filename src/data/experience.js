@@ -2,10 +2,10 @@ export const experience = [
   {
     company: 'Eluvia EMKT', short: 'Eluvia',
     role: { es: 'Software Developer (Part-time, Remoto)', en: 'Software Developer (Part-time, Remote)' },
-    period: { es: 'Jun 2026 - Presente', en: 'Jun 2026 - Present' },
+    period: { es: 'Jun 2026 - Dic 2026', en: 'Jun 2026 - Dec 2026' },
     desc: {
-      es: ['Construyo plataforma operativa interna potenciada con IA para automatizar workflows y centralizar conocimiento', 'Optimizo sistemas web de clientes mejorando organización de componentes y workflows de deployment', 'Integro APIs de IA y Google Workspace para mejorar procesos de la agencia', 'Desarrollo procesos asistidos por IA para construir y mantener estructuras de páginas más eficientes'],
-      en: ['Building internal AI-powered agency operating platform to automate workflows and centralize knowledge', 'Optimizing client website systems improving component organization and deployment workflows', 'Integrating AI APIs and Google Workspace to improve agency processes', 'Developing AI-assisted processes for building and maintaining better page structures']
+      es: ['Construí una plataforma operativa interna potenciada con IA para automatizar workflows y centralizar conocimiento', 'Optimicé sistemas web de clientes mejorando organización de componentes y workflows de deployment', 'Integré APIs de IA y Google Workspace para mejorar procesos de la agencia', 'Desarrollé procesos asistidos por IA para construir y mantener estructuras de páginas más eficientes'],
+      en: ['Built an internal AI-powered agency operating platform to automate workflows and centralize knowledge', 'Optimized client website systems improving component organization and deployment workflows', 'Integrated AI APIs and Google Workspace to improve agency processes', 'Developed AI-assisted processes for building and maintaining better page structures']
     },
     tech: ['React', 'Vite', 'Cloudflare Pages', 'Cloudflare Workers', 'D1', 'Google Workspace APIs', 'AI APIs', 'JavaScript']
   },

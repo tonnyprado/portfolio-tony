@@ -161,19 +161,19 @@ export const PORT = {
     {
       company: "Eluvia EMKT", short: "Eluvia",
       role: { es: "Software Developer (Part-time, Remoto)", en: "Software Developer (Part-time, Remote)" },
-      period: { es: "Jun 2026 - Presente", en: "Jun 2026 - Present" },
+      period: { es: "Jun 2026 - Dic 2026", en: "Jun 2026 - Dec 2026" },
       desc: {
         es: [
-          "Construyo plataforma operativa interna potenciada con IA para automatizar workflows y centralizar conocimiento",
-          "Optimizo sistemas web de clientes mejorando organización de componentes y workflows de deployment",
-          "Integro APIs de IA y Google Workspace para mejorar procesos de la agencia",
-          "Desarrollo procesos asistidos por IA para construir y mantener estructuras de páginas más eficientes",
+          "Construí una plataforma operativa interna potenciada con IA para automatizar workflows y centralizar conocimiento",
+          "Optimicé sistemas web de clientes mejorando organización de componentes y workflows de deployment",
+          "Integré APIs de IA y Google Workspace para mejorar procesos de la agencia",
+          "Desarrollé procesos asistidos por IA para construir y mantener estructuras de páginas más eficientes",
         ],
         en: [
-          "Building internal AI-powered agency operating platform to automate workflows and centralize knowledge",
-          "Optimizing client website systems improving component organization and deployment workflows",
-          "Integrating AI APIs and Google Workspace to improve agency processes",
-          "Developing AI-assisted processes for building and maintaining better page structures",
+          "Built an internal AI-powered agency operating platform to automate workflows and centralize knowledge",
+          "Optimized client website systems improving component organization and deployment workflows",
+          "Integrated AI APIs and Google Workspace to improve agency processes",
+          "Developed AI-assisted processes for building and maintaining better page structures",
         ],
       },
       tech: ["React","Vite","Cloudflare Pages","Cloudflare Workers","D1","Google Workspace APIs","AI APIs","JavaScript"],
@@ -278,6 +278,154 @@ export const PORT = {
 
   /* ---------- PROJECTS ---------- */
   projectList: [
+    {
+      id: "altum-valor",
+      name: "Altum Valor Consulting",
+      hasVideo: false,
+      period: { es: "Dic 2026", en: "Dec 2026" },
+      roleTag: { es: "Frontend Dev & Diseño", en: "Frontend Dev & Design" },
+      tagline: {
+        es: "Landing page trilingüe (ES / EN / 中文) para una firma de consultoría financiera, estratégica y de negocios internacionales.",
+        en: "Trilingual (ES / EN / 中文) landing page for a financial, strategic and international business consulting firm.",
+      },
+      lead: {
+        es: "Sitio de una sola página para Altum Valor Consulting, S.C., firma con más de 35 años de experiencia en asesoría financiera, relaciones institucionales, marketing y real estate. Bloques de pantalla completa con video de fondo, animaciones con GSAP y scroll suave con Lenis, en tres idiomas para atender a clientes en México, inversionistas extranjeros y empresas chinas que buscan entrar al mercado mexicano.",
+        en: "Single-page site for Altum Valor Consulting, S.C., a firm with 35+ years of experience in financial advisory, institutional relations, marketing and real estate. Full-screen blocks with background video, GSAP animations and Lenis smooth scrolling, in three languages to serve clients in Mexico, foreign investors and Chinese companies looking to enter the Mexican market.",
+      },
+      highlights: {
+        es: [
+          "Tres idiomas (español, inglés y chino) con transición de cortina que conserva la posición del scroll",
+          "Intro animada del logo con GSAP: el isotipo aparece y el logotipo sube a la barra de navegación",
+          "Hero en cápsula con video de fondo responsivo (1080p / 720p) que se transforma en la sección Nosotros al hacer scroll",
+          "Paneles sticky apilados para las cuatro áreas de práctica",
+          "Formulario de contacto que envía por WhatsApp o correo, sin backend",
+          "Imágenes WebP generadas por script en varios tamaños y pruebas con Vitest",
+        ],
+        en: [
+          "Three languages (Spanish, English and Chinese) with a curtain transition that keeps the scroll position",
+          "Animated GSAP logo intro: the mark appears and the wordmark rises into the navbar",
+          "Capsule hero with responsive background video (1080p / 720p) that morphs into the About section on scroll",
+          "Stacked sticky panels for the four practice areas",
+          "Contact form that sends via WhatsApp or email, with no backend",
+          "Script-generated WebP images in multiple sizes and tests with Vitest",
+        ],
+      },
+      tech: ["React 19", "TypeScript", "Vite", "GSAP", "Lenis", "Vitest", "WebP / Sharp"],
+      link: "https://altumvalor-consulting.com",
+      media: {
+        hero: "altum/altum-hero.jpg",
+        video: null,
+        gallery: ["altum/altum-about.jpg", "altum/altum-practices.jpg", "altum/altum-model.jpg", "altum/altum-mobile.jpg"],
+      },
+      caseSections: [
+        {
+          title: { es: "El reto", en: "The challenge" },
+          content: {
+            es: "Altum Valor es una firma de consultoría con más de 35 años de trayectoria, pero no tenía una presencia digital a la altura. Su cartera incluye empresarios mexicanos, inversionistas extranjeros y empresas de China que quieren establecerse en México, así que el sitio debía hablarles a los tres en su idioma.\n\nEl objetivo: una landing que transmitiera seriedad y confianza (lo que se espera de una firma financiera) sin verse como la típica página corporativa gris, y que llevara al visitante a contactar a la firma en pocos pasos.",
+            en: "Altum Valor is a consulting firm with more than 35 years of track record, but it lacked a digital presence to match. Its clients include Mexican business owners, foreign investors and Chinese companies looking to set up in Mexico, so the site had to speak to all three in their own language.\n\nThe goal: a landing page that conveyed seriousness and trust (what you expect from a financial firm) without looking like the typical gray corporate page, and that led visitors to contact the firm in just a few steps.",
+          },
+          images: [],
+        },
+        {
+          title: { es: "Diseño", en: "Design" },
+          content: {
+            es: "Partí del logo de la firma para definir la paleta: azul marino profundo, verde y crema. Combiné IBM Plex Serif en los títulos (con itálicas en verde para los acentos) y Arimo en el texto, buscando un tono editorial y elegante.\n\nLa página está hecha de bloques de pantalla completa: un hero en cápsula con video, frases grandes a pantalla completa entre secciones, paneles apilados para las cuatro prácticas (Financiera, Institucional, Marketing y Real Estate) y una pantalla dividida para el contacto. En móvil o con movimiento reducido, las animaciones se simplifican a bloques apilados.",
+            en: "I started from the firm's logo to define the palette: deep navy, green and cream. I paired IBM Plex Serif for headings (with green italics for accents) and Arimo for body text, aiming for an editorial, elegant tone.\n\nThe page is built from full-screen blocks: a capsule hero with video, large full-screen statements between sections, stacked panels for the four practices (Financial, Institutional, Marketing and Real Estate) and a split screen for contact. On mobile or with reduced motion, animations simplify into stacked blocks.",
+          },
+          images: ["altum/altum-hero.jpg", "altum/altum-practices.jpg"],
+        },
+        {
+          title: { es: "Implementación", en: "Implementation" },
+          content: {
+            es: "• React 19 + TypeScript + Vite, con todos los textos de los tres idiomas centralizados en un solo archivo de traducciones\n• Timelines de GSAP para la intro del logo, la transformación hero → Nosotros y las transiciones entre secciones (crossfade)\n• Lenis para scroll suave y efectos de hover direccional en los botones\n• Video de fondo en distintas resoluciones según el dispositivo, con portada WebP\n• Scripts con Sharp para generar las imágenes en 800 y 1600 px y regenerar logo y favicon desde el SVG\n• Pruebas de componentes con Vitest y Testing Library (contacto, selector de idioma, transiciones)",
+            en: "• React 19 + TypeScript + Vite, with all copy for the three languages centralized in a single translations file\n• GSAP timelines for the logo intro, the hero → About transformation and section crossfade transitions\n• Lenis for smooth scrolling and directional hover effects on buttons\n• Background video in different resolutions per device, with a WebP poster\n• Sharp scripts to generate images at 800 and 1600 px and rebuild the logo and favicon from the SVG\n• Component tests with Vitest and Testing Library (contact, language switch, transitions)",
+          },
+          images: ["altum/altum-model.jpg"],
+        },
+        {
+          title: { es: "Resultado", en: "Result" },
+          content: {
+            es: "• Sitio en producción en altumvalor-consulting.com\n• Una sola página que presenta a la firma, sus cuatro prácticas y su modelo de trabajo\n• Contacto directo por WhatsApp, correo y llamada (y WeChat en la versión en chino)\n• Experiencia consistente en escritorio, tablet y celular",
+            en: "• Site live at altumvalor-consulting.com\n• A single page presenting the firm, its four practices and its working model\n• Direct contact via WhatsApp, email and phone (and WeChat in the Chinese version)\n• Consistent experience on desktop, tablet and mobile",
+          },
+          images: ["altum/altum-mobile.jpg"],
+        },
+      ],
+    },
+    {
+      id: "frame-take",
+      name: "FRAME-TAKE",
+      hasVideo: false,
+      period: { es: "Dic 2026", en: "Dec 2026" },
+      roleTag: { es: "Frontend Dev & Diseño", en: "Frontend Dev & Design" },
+      tagline: {
+        es: "Landing page para un estudio creativo social-first en CDMX especializado en video vertical para TikTok e Instagram Reels.",
+        en: "Landing page for a social-first creative studio in Mexico City specializing in vertical video for TikTok and Instagram Reels.",
+      },
+      lead: {
+        es: "Sitio oficial de FRAME-TAKE, una nueva agencia de marketing que produce contenido corto vertical para marcas. Hero con una galería en domo infinita de clips que se arrastra, carrusel de proyectos tipo teléfono, cartas de servicios con física, scroll story por pasos y membresías con precios. Bilingüe (ES / EN) y prerenderizado para SEO.",
+        en: "Official site for FRAME-TAKE, a new marketing agency producing short-form vertical content for brands. A hero with an infinite draggable dome gallery of clips, a phone-style projects carousel, physics-based service cards, a step-by-step scroll story and pricing memberships. Bilingual (ES / EN) and prerendered for SEO.",
+      },
+      highlights: {
+        es: [
+          "Hero con galería en domo 3D infinita de 25 clips, intro del logo con scramble y visor de cámara REC con timecode a 24 fps",
+          "Carrusel de proyectos tipo teléfono con previews de 10 s y lightbox de video vertical con animación FLIP",
+          "Stack de cartas de servicios con física de caída, arrastre y teclado",
+          "Scroll story “Cómo trabajamos”: un gesto = un paso, con manejo de inercia de trackpad y touch",
+          "Membresías con tabla comparativa, servicios a la carta y brief que preselecciona el plan elegido",
+          "Prerender de / y /en/ con hreflang, JSON-LD, sitemap por idioma y validador SEO propio",
+        ],
+        en: [
+          "Hero with an infinite 3D dome gallery of 25 clips, a scrambled logo intro and a REC camera viewfinder with 24 fps timecode",
+          "Phone-style projects carousel with 10 s previews and a vertical-video lightbox with FLIP animation",
+          "Service card stack with drop physics, drag and keyboard support",
+          "“How we work” scroll story: one gesture = one step, handling trackpad and touch inertia",
+          "Memberships with a comparison table, à la carte services and a brief that preselects the chosen plan",
+          "Prerendered / and /en/ with hreflang, JSON-LD, per-language sitemap and a custom SEO validator",
+        ],
+      },
+      tech: ["React 18", "TypeScript", "Vite", "GSAP", "SSR Prerender", "Vercel"],
+      link: "https://frame-take.com",
+      media: {
+        hero: "frametake/frametake-hero.jpg",
+        video: null,
+        gallery: ["frametake/frametake-manifesto.jpg", "frametake/frametake-projects.jpg", "frametake/frametake-services.jpg", "frametake/frametake-process.jpg", "frametake/frametake-mobile.jpg"],
+      },
+      caseSections: [
+        {
+          title: { es: "El reto", en: "The challenge" },
+          content: {
+            es: "FRAME-TAKE es un estudio creativo nuevo en la Ciudad de México que hace video vertical para TikTok e Instagram Reels: estrategia, producción, edición, UGC y gestión de redes. Su lema: “Buen contenido. Otra perspectiva.”\n\nUna agencia que vende contenido que detiene el scroll no podía tener una página estática y aburrida. El sitio tenía que sentirse como su trabajo (dinámico, lleno de video y con personalidad) y a la vez explicar con claridad qué hacen, cómo trabajan y cuánto cuesta, para convertir visitas en briefs.",
+            en: "FRAME-TAKE is a new creative studio in Mexico City making vertical video for TikTok and Instagram Reels: strategy, production, editing, UGC and social media management. Its tagline: “Good content. Different take.”\n\nAn agency that sells scroll-stopping content couldn't have a static, boring page. The site had to feel like their work (dynamic, video-heavy and full of personality) while clearly explaining what they do, how they work and what it costs, to turn visits into briefs.",
+          },
+          images: [],
+        },
+        {
+          title: { es: "Diseño", en: "Design" },
+          content: {
+            es: "La idea central fue la cámara. El hero abre con el logo armándose letra por letra y una galería en domo de clips del equipo, con grano de película y un visor REC con timecode, apertura e ISO. El resto del sitio alterna fondos crema, Rock Blue y naranja, con tipografía enorme y frases directas (“Internet no necesita más anuncios. Necesita mejor contenido.”).\n\nCada sección tiene su propia interacción: un teléfono al centro que reproduce los proyectos, cartas de servicios que se arrastran y caen fuera de cuadro, y una historia por pasos con cortina partida para explicar el proceso.",
+            en: "The central idea was the camera. The hero opens with the logo assembling letter by letter and a dome gallery of team clips, with film grain and a REC viewfinder showing timecode, aperture and ISO. The rest of the site alternates cream, Rock Blue and orange backgrounds, with huge type and direct statements (“The internet doesn't need more ads. It needs better content.”).\n\nEach section has its own interaction: a central phone that plays the projects, service cards you drag and drop out of frame, and a step-by-step story with a split curtain to explain the process.",
+          },
+          images: ["frametake/frametake-hero.jpg", "frametake/frametake-projects.jpg"],
+        },
+        {
+          title: { es: "Implementación", en: "Implementation" },
+          content: {
+            es: "• React 18 + TypeScript estricto + Vite, sin librería de estilos: CSS por componente y design tokens\n• Arquitectura basada en SOLID: todo el contenido (textos ES/EN, precios, links) vive en archivos de configuración, separado de los componentes\n• Hooks propios para animación a 60 fps que solo corren con el elemento en pantalla (domo, física de cartas, parallax, reloj de CDMX)\n• Los videos solo se reproducen cerca del foco y se cargan bajo demanda para cuidar el rendimiento en celular\n• SSR en build: prerender de las rutas en español e inglés, hidratación en cliente, metadatos por idioma y validador de SEO\n• Banner de consentimiento de cookies y aviso de privacidad para los píxeles de medición",
+            en: "• React 18 + strict TypeScript + Vite, with no styling library: per-component CSS and design tokens\n• SOLID-based architecture: all content (ES/EN copy, prices, links) lives in config files, separate from components\n• Custom 60 fps animation hooks that only run while the element is on screen (dome, card physics, parallax, Mexico City clock)\n• Videos only play near focus and load on demand to keep mobile performance in check\n• Build-time SSR: prerendered Spanish and English routes, client hydration, per-language metadata and an SEO validator\n• Cookie consent banner and privacy notice for measurement pixels",
+          },
+          images: ["frametake/frametake-services.jpg", "frametake/frametake-process.jpg"],
+        },
+        {
+          title: { es: "Resultado", en: "Result" },
+          content: {
+            es: "• Sitio en producción en frame-take.com\n• 9 secciones: Hero, Estudio y Showreel, Trayectoria, Proyectos, Servicios, Cómo trabajamos, Membresías, Preguntas frecuentes y Contacto\n• Flujo de conversión completo: elegir membresía → brief prellenado → correo o Calendly\n• Bilingüe con URLs propias por idioma y listo para indexarse",
+            en: "• Site live at frame-take.com\n• 9 sections: Hero, Studio & Showreel, Track record, Projects, Services, How we work, Memberships, FAQ and Contact\n• Full conversion flow: pick a membership → prefilled brief → email or Calendly\n• Bilingual with dedicated per-language URLs and ready to be indexed",
+          },
+          images: ["frametake/frametake-mobile.jpg"],
+        },
+      ],
+    },
     {
       id: "artefacto",
       name: "ARTE FACTO",
@@ -447,7 +595,7 @@ export const PORT = {
       id: "mendiola",
       name: "Mendiola's Logistics",
       hasVideo: true,
-      period: { es: "Mar 2026 - Presente", en: "Mar 2026 - Present" },
+      period: { es: "Mar 2026 - Dic 2026", en: "Mar 2026 - Dec 2026" },
       roleTag: { es: "Full-Stack Dev", en: "Full-Stack Dev" },
       tagline: {
         es: "Sistema de logística y tracking de envíos con ubicación de transportistas en tiempo real.",
