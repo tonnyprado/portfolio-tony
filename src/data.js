@@ -868,7 +868,7 @@ export const PORT = {
     {
       id: "dnhub",
       name: "DnHub",
-      hasVideo: true,
+      hasVideo: false,
       period: { es: "2026", en: "2026" },
       roleTag: { es: "Full-Stack Dev", en: "Full-Stack Dev" },
       tagline: {
@@ -899,7 +899,7 @@ export const PORT = {
       link: null,
       media: {
         hero: "dnhub/dnhub-hero.png",
-        video: "dnhub/dnhub-demo.mov",
+        video: null,
         gallery: ["dnhub/dnhub-hero.png"],
       },
       caseSections: [

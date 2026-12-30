@@ -161,7 +161,7 @@
   left: 0;
   right: 0;
   height: 100vh;
-  background: #1a1a1a;
+  background: var(--bg);
   overflow: hidden;
   z-index: 1;
   display: flex;
@@ -177,7 +177,7 @@
   right: clamp(20px, 4vw, 60px);
   display: flex;
   align-items: center;
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  border: 1px solid var(--line-strong);
   overflow: hidden;
   z-index: 100;
   animation: slideDown 0.6s ease forwards;
@@ -191,7 +191,7 @@
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.08em;
-  color: rgba(255, 255, 255, 0.5);
+  color: var(--ink-3);
   transition: all 0.15s ease;
   position: relative;
 }
@@ -202,8 +202,8 @@
 }
 
 .hero-dark-lang button:hover:not(.active) {
-  color: #fff;
-  background: rgba(255, 255, 255, 0.1);
+  color: var(--ink);
+  background: rgba(36, 48, 64, 0.06);
 }
 
 .hero-dark-lang button:active {
@@ -233,10 +233,26 @@
 }
 
 .hero-dark-photo {
-  width: clamp(180px, 25vw, 360px);
+  display: block;
+  width: clamp(200px, 25vw, 370px);
   height: auto;
-  border-radius: 50%;
-  filter: grayscale(20%) contrast(1.1);
+  transform-origin: 50% 85%;
+  animation: illustrationSway 3.2s ease-in-out 2s infinite;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+/* Wobble / sway — the illustration rocks back and forth */
+@keyframes illustrationSway {
+  0%, 100% { transform: rotate(0deg) translateY(0); }
+  20% { transform: rotate(-4deg) translateY(-4px); }
+  40% { transform: rotate(3deg) translateY(0); }
+  60% { transform: rotate(-2.5deg) translateY(-3px); }
+  80% { transform: rotate(1.5deg) translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-dark-photo { animation: none; }
 }
 
 /* Text rows */
@@ -269,7 +285,7 @@
     gap: 0;
   }
   100% {
-    gap: clamp(180px, 26vw, 380px);
+    gap: clamp(230px, 29vw, 420px);
   }
 }
 
@@ -284,7 +300,7 @@
   font-weight: 900;
   letter-spacing: -0.04em;
   line-height: 1;
-  color: #fff;
+  color: var(--ink);
   white-space: nowrap;
   opacity: 0;
   animation: fadeSlideUp 0.6s ease forwards;
@@ -292,10 +308,12 @@
 
 .hero-dark-name-row .hero-dark-text-left {
   animation-delay: 0.2s;
+  color: var(--ink);
 }
 
 .hero-dark-name-row .hero-dark-text-right {
   animation-delay: 0.3s;
+  color: var(--accent);
 }
 
 /* Role row: FULLSTACK [space for photo] ENGINEER */
@@ -317,10 +335,12 @@
 
 .hero-dark-role-row .hero-dark-text-left {
   animation-delay: 0.4s;
+  color: var(--mauve-deep);
 }
 
 .hero-dark-role-row .hero-dark-text-right {
   animation-delay: 0.5s;
+  color: #5E8FB3;
 }
 
 /* Text appears first with fade slide up */
@@ -361,7 +381,7 @@
     gap: clamp(40px, 8vw, 80px);
   }
   100% {
-    gap: clamp(200px, 28vw, 400px);
+    gap: clamp(270px, 36vw, 500px);
   }
 }
 
@@ -387,14 +407,14 @@
   font-size: 10px;
   letter-spacing: 0.15em;
   text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.4);
+  color: var(--ink-3);
 }
 
 .hero-dark-info-value {
   font-family: var(--font-display);
   font-size: clamp(16px, 2vw, 24px);
   font-weight: 600;
-  color: #fff;
+  color: var(--ink);
 }
 
 /* Navigation */
@@ -541,12 +561,12 @@
 @media (max-width: 900px) {
   @keyframes expandGap {
     0% { gap: 0; }
-    100% { gap: clamp(120px, 24vw, 240px); }
+    100% { gap: clamp(170px, 30vw, 300px); }
   }
 
   @keyframes expandGapInfo {
     0% { gap: clamp(30px, 6vw, 60px); }
-    100% { gap: clamp(140px, 26vw, 260px); }
+    100% { gap: clamp(190px, 32vw, 320px); }
   }
 
   .hero-dark-name-row span {
@@ -558,7 +578,7 @@
   }
 
   .hero-dark-photo {
-    width: clamp(100px, 20vw, 200px);
+    width: clamp(160px, 28vw, 280px);
   }
 
   .hero-dark-info {
@@ -614,7 +634,7 @@
   }
 
   .hero-dark-photo {
-    width: clamp(120px, 35vw, 180px);
+    width: clamp(180px, 55vw, 260px);
   }
 
   /* Text rows become single centered blocks */

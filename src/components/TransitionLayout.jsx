@@ -1,5 +1,7 @@
 import { Outlet } from 'react-router-dom';
 import { TransitionProvider, useTransition } from '../context/TransitionContext';
+import { useSeo } from '../hooks/useSeo';
+import { useAnalytics } from '../hooks/useAnalytics';
 
 function TransitionOverlay() {
   const { transition, phase } = useTransition();
@@ -56,6 +58,10 @@ function TransitionOverlay() {
 }
 
 function TransitionLayoutInner() {
+  // Order matters: SEO updates document.title before the page view is sent.
+  useSeo();
+  useAnalytics();
+
   return (
     <>
       <Outlet />

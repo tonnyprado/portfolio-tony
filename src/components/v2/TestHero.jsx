@@ -1,4 +1,4 @@
-import mePhoto from '../../assets/meee2.png';
+import heroIllustration from '../../assets/hero-illustration.png';
 
 function TestHero({ lang, setLang, onNavigate }) {
 
@@ -28,7 +28,7 @@ function TestHero({ lang, setLang, onNavigate }) {
       <div className="hero-dark-split">
         {/* Photo - center */}
         <div className="hero-dark-photo-wrapper">
-          <img src={mePhoto} alt="Marco Prado" className="hero-dark-photo" />
+          <img src={heroIllustration} alt="Marco Prado — ilustración" className="hero-dark-photo" />
         </div>
 
         {/* Name row: MARCO [photo] PRADO */}
