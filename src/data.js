@@ -311,7 +311,7 @@ export const PORT = {
         ],
       },
       tech: ["React 19", "TypeScript", "Vite", "GSAP", "Lenis", "Vitest", "WebP / Sharp"],
-      link: "https://altumvalor-consulting.com",
+      link: "https://altum-valor.vercel.app",
       media: {
         hero: "altum/altum-hero.jpg",
         video: null,
@@ -345,8 +345,8 @@ export const PORT = {
         {
           title: { es: "Resultado", en: "Result" },
           content: {
-            es: "• Sitio en producción en altumvalor-consulting.com\n• Una sola página que presenta a la firma, sus cuatro prácticas y su modelo de trabajo\n• Contacto directo por WhatsApp, correo y llamada (y WeChat en la versión en chino)\n• Experiencia consistente en escritorio, tablet y celular",
-            en: "• Site live at altumvalor-consulting.com\n• A single page presenting the firm, its four practices and its working model\n• Direct contact via WhatsApp, email and phone (and WeChat in the Chinese version)\n• Consistent experience on desktop, tablet and mobile",
+            es: "• Sitio en línea (versión temporal en altum-valor.vercel.app)\n• Una sola página que presenta a la firma, sus cuatro prácticas y su modelo de trabajo\n• Contacto directo por WhatsApp, correo y llamada (y WeChat en la versión en chino)\n• Experiencia consistente en escritorio, tablet y celular",
+            en: "• Site online (temporary version at altum-valor.vercel.app)\n• A single page presenting the firm, its four practices and its working model\n• Direct contact via WhatsApp, email and phone (and WeChat in the Chinese version)\n• Consistent experience on desktop, tablet and mobile",
           },
           images: ["altum/altum-mobile.jpg"],
         },

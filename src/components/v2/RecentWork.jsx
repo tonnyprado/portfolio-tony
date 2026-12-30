@@ -3,36 +3,36 @@ import { PORT } from '../../data';
 import { useTransition } from '../../context/TransitionContext';
 
 // Import project images
-import marneeHero from '../../assets/marnee/mainpage.png';
-import marneeLogin from '../../assets/marnee/login.png';
+import altumHero from '../../assets/altum/altum-hero.jpg';
+import altumPractices from '../../assets/altum/altum-practices.jpg';
+import altumAbout from '../../assets/altum/altum-about.jpg';
 import mendiolaHero from '../../assets/mendiola-platform/loginpage.png';
 import mendiolaDashboard from '../../assets/mendiola-platform/dashboard.png';
 import mendiolaShipments from '../../assets/mendiola-platform/shipments.png';
-import belleHero from '../../assets/daniweb/belle-pielle-hero.png';
-import belleDani1 from '../../assets/daniweb/dani1.png';
-import belleDani2 from '../../assets/daniweb/dani2.png';
+import frametakeHero from '../../assets/frametake/frametake-hero.jpg';
+import frametakeProjects from '../../assets/frametake/frametake-projects.jpg';
+import frametakeServices from '../../assets/frametake/frametake-services.jpg';
 
 // Import project videos
 import mendiolaVideo from '../../assets/mendiola-platform/mendiola-demo.mp4';
-import belleVideo from '../../assets/daniweb/belle-demo-1.mp4';
 
-const FEATURED_PROJECTS = ['marnee', 'mendiola', 'belle'];
+const FEATURED_PROJECTS = ['altum-valor', 'mendiola', 'frame-take'];
 
 const PROJECT_MEDIA = {
-  marnee: {
+  'altum-valor': {
     video: null,
-    hero: marneeHero,
-    thumbnails: [marneeHero, marneeLogin],
+    hero: altumHero,
+    thumbnails: [altumPractices, altumAbout],
   },
   mendiola: {
     video: mendiolaVideo,
     hero: mendiolaHero,
     thumbnails: [mendiolaDashboard, mendiolaShipments],
   },
-  belle: {
-    video: belleVideo,
-    hero: belleHero,
-    thumbnails: [belleDani1, belleDani2],
+  'frame-take': {
+    video: null,
+    hero: frametakeHero,
+    thumbnails: [frametakeProjects, frametakeServices],
   },
 };
 
@@ -46,7 +46,10 @@ function RecentWork({ lang }) {
   const { startTransition } = useTransition();
   const t = (o) => o[lang];
 
-  const projects = PORT.projectList.filter(p => FEATURED_PROJECTS.includes(p.id));
+  // Keep the order of FEATURED_PROJECTS, not the order of projectList
+  const projects = FEATURED_PROJECTS
+    .map(id => PORT.projectList.find(p => p.id === id))
+    .filter(Boolean);
 
   return (
     <section className="v2-recent-work splash-reveal" id="work">
